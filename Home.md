@@ -1,1 +1,18 @@
-Welcome to the Zlog_AdRI wiki!
+**Welcome to the Zlog_AdRI wiki!**
+
+<img src="https://github.com/SandraKla/Zlog_AdRI/blob/master/Logo.svg" width="225px" height="150px" align="right"/>
+
+This Shiny App computes for each age group the zlog values of the preceding and the subsequent age group for different analytes. If the zlog value deviates significantly, the reference intervals should possibly be renewed with the Shiny App [Age-dependent-Reference-Intervals](https://github.com/SandraKla/Age-dependent-Reference-Intervals) in order to obtain age-dependent reference intervals. 
+
+## Versions 
+
+* [R](https://www.r-project.org): Version 3.6.1 (_Action of the Toes_)
+* [shiny](https://cran.r-project.org/web/packages/shiny/index.html): Version 1.4.0
+
+## Contact
+
+Please contact the developer under the Email-adress: _sandrakla97@web.de_, if you have any questions or problems.
+
+## References
+
+David A Colantonio, Lianna Kyriakopoulou, Man Khun Chan, Caitlin H Daly, Davor Brinc, Allison A Venner, Maria D Pasic, David Armbruster, Khosrow Adeli, Closing the Gaps in Pediatric Laboratory Reference Intervals: A CALIPER Database of 40 Biochemical Markers in a Healthy and Multiethnic Population of Children, Clinical Chemistry, Volume 58, Issue 5, 1 May 2012, Pages 854–868, [https://doi.org/10.1373/clinchem.2011.177741](https://doi.org/10.1373/clinchem.2011.177741)
