@@ -4,6 +4,10 @@
 
 This Shiny App computes for each age group the zlog values of the preceding and the subsequent age group for different analytes. If the zlog value deviates significantly, the reference intervals should possibly be renewed with the Shiny App [Age-dependent-Reference-Intervals](https://github.com/SandraKla/Age-dependent-Reference-Intervals) in order to obtain age-dependent reference intervals. 
 
+The lower and upper reference limits _LL_ and _UL_ can transform any result x into a zlog value using the following equation:
+
+zlog = (log(x)–(log(LL)+log(UL))/2) * 3.92/(log(UL)–log(LL)) ⋅
+
 ## Versions 
 
 * [R](https://www.r-project.org): Version 3.6.1 (_Action of the Toes_)
