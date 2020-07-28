@@ -11,6 +11,7 @@ zlog = (log(x)–(log(LL)+log(UL))/2) * 3.92/(log(UL)–log(LL)) ⋅
 ## Versions 
 
 * [R](https://www.r-project.org): Version 3.6.1 (_Action of the Toes_)
+* [DT](https://cran.r-project.org/web/packages/DT/index.html): Version 0.11
 * [shiny](https://cran.r-project.org/web/packages/shiny/index.html): Version 1.4.0
 
 ## Contact
