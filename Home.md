@@ -1,6 +1,6 @@
 **Welcome to the Zlog_AdRI wiki!**
 
-<img src="https://github.com/SandraKla/Zlog_AdRI/blob/master/Logo.svg" width="225px" height="150px" align="right"/>
+<img src="https://github.com/SandraKla/Zlog_AdRI/blob/master/www/Logo.svg" width="225px" height="150px" align="right"/>
 
 This Shiny App computes for each age group the zlog values of the preceding and the subsequent age group for different analytes. If the zlog value deviates significantly, the reference intervals should possibly be renewed with the Shiny App [Age-dependent-Reference-Intervals](https://github.com/SandraKla/Age-dependent-Reference-Intervals) in order to obtain age-dependent reference intervals. 
 
