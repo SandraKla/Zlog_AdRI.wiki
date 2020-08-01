@@ -2,11 +2,15 @@
 
 <img src="https://github.com/SandraKla/Zlog_AdRI/blob/master/www/Logo.svg" width="225px" height="150px" align="right"/>
 
-This Shiny App computes for each age group the zlog values of the preceding and the subsequent age group for different analytes. If the zlog value deviates significantly, the reference intervals should possibly be renewed with the Shiny App [Age-dependent-Reference-Intervals](https://github.com/SandraKla/Age-dependent-Reference-Intervals) in order to obtain age-dependent reference intervals. 
+This Shiny App computes the zlog values of the preceding and the subsequent reference interval for different analytes for each age group. If the zlog value deviates significantly from -1.96 to 1.96, the reference intervals should possibly be renewed with the Shiny App [Age-dependent-Reference-Intervals](https://github.com/SandraKla/Age-dependent-Reference-Intervals) in order to obtain age-dependent reference intervals. 
 
-The lower and upper reference limits _LL_ and _UL_ can transform any result x into a zlog value using the following equation:
+The lower and upper reference limits LL and UL can transform any result x into a zlog value using the following equation: 
 
-zlog = (log(x)–(log(LL)+log(UL))/2) * 3.92/(log(UL)–log(LL)) ⋅
+`zlog = (log(x)–(log(LL)+log(UL))/2) * 3.92/(log(UL)–log(LL))` 
+
+## Data from the CALIPER Study
+
+The [CALIPER](https://caliper.research.sickkids.ca/#/) dataset with age-dependent reference intervals has been implemented into this Shiny App. For this purpose, the data was brought into the appropriate shape for the analysis from the table [Supplemental Table 2:](https://academic.oup.com/clinchem/article/58/5/854/5620695#supplementary-data) Age-Specific and Sex-Specific Pediatric Reference Intervals for 40 Biochemical Markers (SI UNITS).
 
 ## Versions 
 
@@ -16,7 +20,7 @@ zlog = (log(x)–(log(LL)+log(UL))/2) * 3.92/(log(UL)–log(LL)) ⋅
 
 ## Contact
 
-Please contact the developer under the Email-adress: _sandrakla97@web.de_, if you have any questions or problems.
+Please contact the developer under the email address _sandrakla97@web.de_ if you have any questions or problems.
 
 ## References
 
