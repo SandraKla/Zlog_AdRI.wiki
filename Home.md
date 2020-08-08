@@ -8,6 +8,8 @@ The lower and upper reference limits LL and UL can transform any result x into a
 
 `zlog = (log(x)–(log(LL)+log(UL))/2) * 3.92/(log(UL)–log(LL))` 
 
+For new data use the [Template](https://github.com/SandraKla/Zlog_AdRI/blob/master/data/CALIPER.csv) with the columns: **CODE** (name of the analyte); **CODE2** (details of the analyte); **LABUNIT** (unit of the analyte); **SEX**; **UNIT** (unit of the age range in year/month/week/day); **AgeFrom** and **AgeUntil** (age range); **LowerLimit** and **UpperLimit** (reference intervals).
+
 ## Data from the CALIPER Study
 
 The [CALIPER](https://caliper.research.sickkids.ca/#/) dataset with age-dependent reference intervals has been implemented into this Shiny App. For this purpose, the data was brought into the appropriate shape for the analysis from the table [Supplemental Table 2:](https://academic.oup.com/clinchem/article/58/5/854/5620695#supplementary-data) Age-Specific and Sex-Specific Pediatric Reference Intervals for 40 Biochemical Markers (SI UNITS).
