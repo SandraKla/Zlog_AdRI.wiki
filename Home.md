@@ -12,13 +12,13 @@ For new data use the [Template](https://github.com/SandraKla/Zlog_AdRI/blob/mast
 
 ## Data from the CALIPER Study
 
-The [CALIPER](https://caliper.research.sickkids.ca/#/) dataset with age-dependent reference intervals has been implemented into this Shiny App. For this purpose, the data was brought into the appropriate shape for the analysis from the table [Supplemental Table 2:](https://academic.oup.com/clinchem/article/58/5/854/5620695#supplementary-data) Age-Specific and Sex-Specific Pediatric Reference Intervals for 40 Biochemical Markers (SI UNITS).
+The [CALIPER](https://caliper.research.sickkids.ca/#/) dataset with age-dependent reference intervals has been implemented into this Shiny App. For this purpose, the data was brought into the appropriate shape for the analysis from the table [Supplemental Table 2](https://academic.oup.com/clinchem/article/58/5/854/5620695#supplementary-data) from Age-Specific and Sex-Specific Pediatric Reference Intervals for 40 Biochemical Markers.
 
 ## Versions 
 
 * [R](https://www.r-project.org): Version 3.6.1 (_Action of the Toes_)
-* [DT](https://cran.r-project.org/web/packages/DT/index.html): Version 0.11
-* [shiny](https://cran.r-project.org/web/packages/shiny/index.html): Version 1.4.0
+* [DT](https://cran.r-project.org/web/packages/DT/index.html): Version 0.11 | 0.13
+* [shiny](https://cran.r-project.org/web/packages/shiny/index.html): Version 1.4.0 | 1.4.0.2
 
 ## Contact
 
