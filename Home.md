@@ -17,7 +17,7 @@ The [CALIPER](https://caliper.research.sickkids.ca/#/) dataset with age-dependen
 ## Versions 
 
 * [R](https://www.r-project.org): Version 3.6.1 (_Action of the Toes_)
-* [DT](https://cran.r-project.org/web/packages/DT/index.html): Version 0.11 | 0.13
+* [DT](https://cran.r-project.org/web/packages/DT/index.html): Version (0.11) | 0.13 | 0.15
 * [shiny](https://cran.r-project.org/web/packages/shiny/index.html): Version 1.4.0 | 1.4.0.2
 
 ## Contact
