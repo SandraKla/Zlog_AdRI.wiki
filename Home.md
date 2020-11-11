@@ -12,6 +12,8 @@ The lower reference limits (LL) and upper reference limits (UL) can transform an
 
 <img src="https://render.githubusercontent.com/render/math?math={zlog=(log(x) - \frac{log(UG) %2B log(OG)}{2}}) * \frac{3.92}{log(OG) - log(UG)}" align="center">
 
+***
+
 The [CALIPER](https://caliper.research.sickkids.ca/#/) dataset with age-dependent reference intervals has been implemented into this Shiny App. For this purpose, the data was brought into the appropriate shape for the analysis from the table [Supplemental Table 2](https://academic.oup.com/clinchem/article/58/5/854/5620695#supplementary-data) from Age-Specific and Sex-Specific Pediatric Reference Intervals for 40 Biochemical Markers.
 For new data use the CALIPER-Dataset as [template](https://github.com/SandraKla/Zlog_AdRI/blob/master/data/CALIPER.csv) with the columns, like in the CALIPER-Dataset in row 25: `Calcium  mmol/L   M year       0        1       2.13       2.74`: 
 
