@@ -2,20 +2,12 @@
 
 <img src="https://github.com/SandraKla/Zlog_AdRI/blob/master/www/Logo.svg" width="225px" height="150px" align="right"/>
 
-This Shiny App computes the zlog values of the preceding and the subsequent reference interval for different analytes for each age group. If the zlog value deviates significantly from -1.96 to 1.96, the reference intervals should possibly be renewed. 
-
-For example with the Shiny App [Age-dependent-Reference-Intervals](https://github.com/SandraKla/Age-dependent-Reference-Intervals) in order to obtain age-dependent reference intervals. 
-
-***
-
-The lower reference limits (LL) and upper reference limits (UL) can transform any result x into a zlog value using the following equation: 
+This Shiny App computes the zlog values of the preceding and the subsequent reference interval for different analytes for each age group. If the zlog value deviates significantly from -1.96 to 1.96, the reference intervals should possibly be renewed. The lower reference limits (LL) and upper reference limits (UL) can transform any result x into a zlog value using the following equation: 
 
 <img src="https://render.githubusercontent.com/render/math?math={zlog=(log(x) - \frac{log(UG) %2B log(OG)}{2}}) * \frac{3.92}{log(OG) - log(UG)}" align="center">
 
-***
-
 The [CALIPER](https://caliper.research.sickkids.ca/#/) dataset with age-dependent reference intervals has been implemented into this Shiny App. For this purpose, the data was brought into the appropriate shape for the analysis from the table [Supplemental Table 2](https://academic.oup.com/clinchem/article/58/5/854/5620695#supplementary-data) from Age-Specific and Sex-Specific Pediatric Reference Intervals for 40 Biochemical Markers.
-For new data use the CALIPER-Dataset as [template](https://github.com/SandraKla/Zlog_AdRI/blob/master/data/CALIPER.csv) with the columns, like in the CALIPER-Dataset in row 25: `Calcium  mmol/L   M year       0        1       2.13       2.74`: 
+For new data use the CALIPER-Dataset as [template](https://github.com/SandraKla/Zlog_AdRI/blob/master/data/CALIPER.csv) with the columns: 
 
 * **CODE**: Name of the analyte ("Calcium") 
 * **LABUNIT**: Unit of the analyte ("mmol/L")
