@@ -18,13 +18,11 @@ For new data use the CALIPER-Dataset as [template](https://github.com/SandraKla/
 * **LowerLimit**: Start of the reference interval (LL)
 * **UpperLimit** Start of the reference interval (UL)
 
-
-
 ## Versions 
 
-* [R](https://www.r-project.org): ≥ 3.6.1 
-* [DT](https://cran.r-project.org/web/packages/DT/index.html): ≥ 0.13
-* [shiny](https://cran.r-project.org/web/packages/shiny/index.html): ≥ 1.4.0
+* [R](https://www.r-project.org) ≥ 3.6.1 
+* [DT](https://cran.r-project.org/web/packages/DT/index.html) ≥ 0.13
+* [shiny](https://cran.r-project.org/web/packages/shiny/index.html) ≥ 1.4.0
 
 ## Contact
 
