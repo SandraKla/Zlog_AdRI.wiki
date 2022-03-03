@@ -28,7 +28,10 @@ Link to the publication: _A Tool for Plausibility Checks of Reference Interval L
 
 ## Contact
 
-Please contact the developer under the email address _s.klawitter@ostfalia.de_ if you have any questions or problems.
+You are welcome to:
+- Submit suggestions and Bugs at: https://github.com/SandraKla/Zlog_AdRI/issues
+- Make a pull request on: https://github.com/SandraKla/Zlog_AdRI/pulls
+- Write an Email with any questions and problems to: s.klawitter@ostfalia.de
 
 ## References
 
