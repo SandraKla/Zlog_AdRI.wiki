@@ -20,6 +20,9 @@ For new data use the CALIPER-Dataset as [template](https://github.com/SandraKla/
 
 Link to the publication: _A Tool for Plausibility Checks of Reference Interval Limits_
 
+<img src="https://github.com/SandraKla/Zlog_AdRI/blob/master/docs/shiny.png"/>
+<img src="https://github.com/SandraKla/Zlog_AdRI/blob/master/docs/table.png"/>
+
 ## Versions 
 
 * [R](https://www.r-project.org) ≥ 4.1.2
