@@ -11,7 +11,7 @@ For new data use the CALIPER-Dataset as [template](https://github.com/SandraKla/
 
 * **CODE**: Name of the analyte ("Calcium") 
 * **LABUNIT**: Unit of the analyte ("mmol/L")
-* **SEX**: "M" for male, "F" for female and "AL" for both
+* **SEX**: "M" for male, "F" for female and "MF" for both
 * **UNIT**: Unit of the age range in "year", "month", "week" or "day"
 * **AgeFrom**: Start of the age range 
 * **AgeUntil**: End of the age range 
@@ -28,6 +28,8 @@ Link to the publication: _A Tool for Plausibility Checks of Reference Interval L
 * [R](https://www.r-project.org) ≥ 4.1.2
 * [DT](https://cran.r-project.org/web/packages/DT/index.html) ≥ 0.21
 * [shiny](https://cran.r-project.org/web/packages/shiny/index.html) ≥ 1.7.1
+
+Older versions may also work, but full functionality is not guaranteed.
 
 ## Contact
 
