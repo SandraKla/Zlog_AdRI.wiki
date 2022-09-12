@@ -18,7 +18,7 @@ For new data use the CALIPER-Dataset as [template](https://github.com/SandraKla/
 * **LowerLimit**: Start of the reference interval (LL)
 * **UpperLimit** Start of the reference interval (UL)
 
-Link to the publication: _A Tool for Plausibility Checks of Reference Interval Limits_
+Link to the publication: _A zlog-based algorithm and tool for plausibility checks of reference intervals_
 
 <img src="https://github.com/SandraKla/Zlog_AdRI/blob/master/docs/shiny.png"/>
 <img src="https://github.com/SandraKla/Zlog_AdRI/blob/master/docs/table.png"/>
