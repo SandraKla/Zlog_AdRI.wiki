@@ -18,7 +18,7 @@ For new data use the CALIPER-Dataset as [template](https://github.com/SandraKla/
 * **LowerLimit**: Start of the reference interval (LL)
 * **UpperLimit** Start of the reference interval (UL)
 
-Link to the publication: _A zlog-based algorithm and tool for plausibility checks of reference intervals_
+Link to the publication: [A zlog-based algorithm and tool for plausibility checks of reference intervals](https://www.degruyter.com/document/doi/10.1515/cclm-2022-0688/html)
 
 <img src="https://github.com/SandraKla/Zlog_AdRI/blob/master/docs/shiny.png"/>
 <img src="https://github.com/SandraKla/Zlog_AdRI/blob/master/docs/table.png"/>
@@ -28,6 +28,7 @@ Link to the publication: _A zlog-based algorithm and tool for plausibility check
 * [R](https://www.r-project.org) ≥ 4.1.2
 * [DT](https://cran.r-project.org/web/packages/DT/index.html) ≥ 0.21
 * [shiny](https://cran.r-project.org/web/packages/shiny/index.html) ≥ 1.7.1
+* [shinydashboard](https://cran.r-project.org/web/packages/shinydashboard/index.html) ≥ 0.7.2
 
 Older versions may also work, but full functionality is not guaranteed.
 
